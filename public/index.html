@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Age Calculator</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta
+      name="description"
+      content="Fast, lightweight age calculator. Enter your date of birth to instantly see your exact age in years, months, and days."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div class="brand">
+          <div class="logo-circle">A</div>
+          <div class="brand-text">
+            <h1>LeafAge</h1>
+            <p>Instant age calculator</p>
+          </div>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="hero">
+          <div class="hero-text">
+            <h2>Know your exact age in a single click.</h2>
+            <p>
+              Pick your date of birth and get your age in
+              <span>years, months, and days</span> — calculated entirely in your
+              browser for maximum speed and privacy.
+            </p>
+            <ul class="pill-list">
+              <li>Blazing fast</li>
+              <li>No data leaves your device</li>
+              <li>Works on mobile &amp; desktop</li>
+            </ul>
+          </div>
+
+          <div class="card" id="age-card">
+            <form id="age-form" novalidate>
+              <label class="field-label" for="dob">Date of birth</label>
+              <input
+                type="date"
+                id="dob"
+                name="dob"
+                max=""
+                required
+                class="date-input"
+              />
+
+              <div class="helper-text">
+                <p>We never send your date anywhere. All calculations are done locally.</p>
+              </div>
+
+              <button type="submit" class="primary-button" id="calc-button">
+                Calculate age
+              </button>
+
+              <div class="status" id="status" aria-live="polite"></div>
+
+              <div class="results" id="results" hidden>
+                <div class="result-main">
+                  <p class="result-label">You are</p>
+                  <p class="result-age" id="age-text">—</p>
+                </div>
+                <div class="result-grid">
+                  <div class="result-pill">
+                    <span class="result-number" id="years">0</span>
+                    <span class="result-unit">years</span>
+                  </div>
+                  <div class="result-pill">
+                    <span class="result-number" id="months">0</span>
+                    <span class="result-unit">months</span>
+                  </div>
+                  <div class="result-pill">
+                    <span class="result-number" id="days">0</span>
+                    <span class="result-unit">days</span>
+                  </div>
+                </div>
+                <p class="result-extra" id="next-birthday-text"></p>
+              </div>
+            </form>
+          </div>
+        </section>
+
+        <section class="feature-grid">
+          <article class="feature">
+            <h3>Fast &amp; lightweight</h3>
+            <p>
+              Pure HTML, CSS, and JavaScript — no heavy frameworks or trackers.
+            </p>
+          </article>
+          <article class="feature">
+            <h3>Privacy‑first</h3>
+            <p>
+              Your date of birth never leaves your device. Everything runs in
+              your browser.
+            </p>
+          </article>
+          <article class="feature">
+            <h3>Green, calming design</h3>
+            <p>
+              Subtle green accents inspired by leaves for a modern, focused
+              experience.
+            </p>
+          </article>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>© <span id="year"></span> LeafAge. All rights reserved.</p>
+      </footer>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+  </html>
+
